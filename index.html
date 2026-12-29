@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OVERVOLTEDGE · Dreaming Saints</title>
+<meta name="description" content="Illegal street racing in a Tesla-punk city. In development for Windows.">
+<link rel="icon" href="img/badge.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="back" src="img/start.jpg" alt="Start of a four car race in a wet neon street" width="2200" height="928" fetchpriority="high">
+  <div class="stripes"></div>
+  <a class="studio" href="https://dreamingsaints.com/">Dreaming Saints</a>
+  <div class="title">
+    <h1 class="ink logo" data-text="OVER|VOLT|EDGE">OVERVOLTEDGE</h1>
+    <p class="tag">Illegal street racing<br>in a Tesla-punk city</p>
+    <p class="meta">In development for Windows</p>
+    <p class="cta"><a class="btn" href="#drive"><span>See the game</span></a></p>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true"><div class="ticker"><div></div></div></div>
+
+<main>
+  <section class="shot" id="drive">
+    <figure><img src="img/boost.jpg" alt="Boost: blue trails behind the car, the street stretched" width="1280" height="720" loading="lazy"></figure>
+    <div class="say">
+      <h2 class="ink">BOOST</h2>
+      <p>Hit boost and the street stretches. Speed lines, long trails, a wider view.</p>
+      <ul><li>Racing with traffic on the road</li><li>Rain that comes and goes, wet roads that reflect the city</li><li>Signs, lamps and the HUD move with the music</li></ul>
+    </div>
+  </section>
+
+  <section class="shot flip">
+    <figure>
+      <img src="img/busted.jpg" alt="Police car from behind under a BUSTED, straight to jail banner" width="960" height="540" loading="lazy">
+      <img class="small" src="img/arrest.jpg" alt="An officer puts the driver on the hood of a red car" width="960" height="540" loading="lazy">
+    </figure>
+    <div class="say">
+      <h2 class="ink red">BUSTED</h2>
+      <p>The police own the streets. You race anyway.</p>
+      <ul><li>Heat levels, patrols and pursuits</li><li>Get caught and an officer pulls you out of the car</li><li>Sign the arrest statement, pay the fine and the repair</li></ul>
+    </div>
+  </section>
+
+  <section class="shot">
+    <figure><img src="img/snowline.jpg" alt="Entering Snowline: the car on a snowy road" width="1280" height="720" loading="lazy"></figure>
+    <div class="say">
+      <h2 class="ink blue">OPEN ROAD</h2>
+      <p>An open city split into districts. The first one is White Grid.</p>
+      <ul><li>Districts unlock with reputation, each with a boss</li><li>Snow, desert, swamp and lava</li><li>Garages, a car dealer and safehouses</li></ul>
+    </div>
+  </section>
+
+  <section class="events">
+    <h2 class="ink">13 EVENTS</h2>
+    <ol>
+      <li>Sprint race</li><li>Lap race</li><li>Duel</li><li>Street dash</li><li>Time trial</li><li>Taxi fare</li><li>Delivery</li>
+      <li>Ram the driver</li><li>Wreck the rival</li><li>Tail the car</li><li>Shake the hunter</li><li>Bounty hunt</li><li>Wilds run</li>
+    </ol>
+  </section>
+
+  <section class="wall">
+    <figure><img src="img/speed.jpg" alt="250 km/h down a city street" width="1280" height="720" loading="lazy"><figcaption>Race for money. Upgrade the car. Race harder.</figcaption></figure>
+    <figure><img src="img/map.jpg" alt="The map of White Grid with garages, dealers and events" width="1280" height="720" loading="lazy"><figcaption>Set a mark on the map and drive there.</figcaption></figure>
+  </section>
+
+  <section class="end">
+    <h2 class="ink">22 CARS</h2>
+    <p>Buy them, upgrade them, change paint and parts. Rivals drive the same range.</p>
+    <p>29 music tracks, or your own music folder. Gamepad and keyboard.</p>
+    <p class="cta"><a class="btn" href="https://dreamingsaints.com/"><span>Dreaming Saints</span></a> <a class="btn ghost" href="https://cm.dreamingsaints.com/"><span>Same planet: COLLAPSE MACHINE</span></a></p>
+  </section>
+</main>
+
+<div class="stripes"></div>
+<footer>
+  <p><a href="https://dreamingsaints.com/">Dreaming Saints</a></p>
+  <p>Pictures are from the game in development.</p>
+</footer>
+<script src="lettering.js"></script>
+<script>
+  const names = [...document.querySelectorAll(".events li")].map((li) => li.textContent);
+  const run = names.map((n) => `<b>${n}</b>`).join("");
+  document.querySelector(".ticker div").innerHTML = run + run;
+</script>
+</body>
+</html>
